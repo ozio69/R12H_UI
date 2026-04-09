@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
@@ -30,6 +31,7 @@ namespace R12H_UI
             timer1.Start();
 
             btnIPCDisconnect.Enabled = false;
+            btnIPCConnect.ForeColor = System.Drawing.Color.White;
             this.FormClosing += (s, e) => { _ipcClient?.Dispose(); };
         }
 
@@ -101,6 +103,18 @@ namespace R12H_UI
                     txtPack2Protect2,
                     txtPack2Protect2nd);
             }
+            catch (IOException ex)
+            {
+                HandleIpcConnectionLost(ex);
+            }
+            catch (System.Net.Sockets.SocketException ex)
+            {
+                HandleIpcConnectionLost(ex);
+            }
+            catch (ObjectDisposedException ex)
+            {
+                HandleIpcConnectionLost(ex);
+            }
             catch (Exception ex)
             {
                 AppendLog($"[IPC] 通訊狀態讀取失敗: {ex.Message}");
@@ -116,6 +130,27 @@ namespace R12H_UI
             pb.BackgroundImage = isAbnormal
                 ? Properties.Resources.red_light_filled_128x128
                 : Properties.Resources.green_light_filled_128x128;
+        }
+
+        private void HandleIpcConnectionLost(Exception ex)
+        {
+            try
+            {
+                _ipcClient?.Dispose();
+            }
+            catch
+            {
+            }
+
+            _ipcClient = null;
+            btnIPCConnect.Enabled = true;
+            btnIPCDisconnect.Enabled = false;
+            btnIPCConnect.ForeColor = System.Drawing.Color.White;
+            SetCommLight(pbINVCommu, true);
+            SetCommLight(pbPack1Commu, true);
+            SetCommLight(pbPack2Commu, true);
+
+            AppendLog($"[IPC] 連線中斷，已自動斷線: {ex.Message}");
         }
 
         private PackStatusSnapshot ReadPackStatus(ushort registerOffset)
@@ -301,12 +336,14 @@ namespace R12H_UI
                 AppendLog($"[IPC] 已連線至 {host}:{port}");
                 btnIPCConnect.Enabled = false;
                 btnIPCDisconnect.Enabled = true;
+                btnIPCConnect.ForeColor = System.Drawing.Color.Lime;
             }
             catch (Exception ex)
             {
                 _ipcClient.Dispose();
                 _ipcClient = null;
                 AppendLog($"[IPC] 連線失敗: {ex.Message}");
+                btnIPCConnect.ForeColor = System.Drawing.Color.White;
                 MessageBox.Show($"連線失敗:\n{ex.Message}", "錯誤", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -317,6 +354,7 @@ namespace R12H_UI
             AppendLog("[IPC] 已斷線。");
             btnIPCConnect.Enabled = true;
             btnIPCDisconnect.Enabled = false;
+            btnIPCConnect.ForeColor = System.Drawing.Color.White;
         }
 
         private sealed class PollSnapshot

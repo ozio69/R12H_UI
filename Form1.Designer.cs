@@ -144,6 +144,10 @@
             this.label85 = new System.Windows.Forms.Label();
             this.label86 = new System.Windows.Forms.Label();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
+            this.pbINVBatHVWarning = new System.Windows.Forms.PictureBox();
+            this.label17 = new System.Windows.Forms.Label();
+            this.pbINVCtrlTemp = new System.Windows.Forms.PictureBox();
+            this.label16 = new System.Windows.Forms.Label();
             this.pbINVRefBaseVolt = new System.Windows.Forms.PictureBox();
             this.label87 = new System.Windows.Forms.Label();
             this.pbINVPV2HiV = new System.Windows.Forms.PictureBox();
@@ -201,10 +205,6 @@
             this.label13 = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
-            this.pbINVCtrlTemp = new System.Windows.Forms.PictureBox();
-            this.label16 = new System.Windows.Forms.Label();
-            this.pbINVBatHVWarning = new System.Windows.Forms.PictureBox();
-            this.label17 = new System.Windows.Forms.Label();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVCommu)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbPack2Commu)).BeginInit();
@@ -214,6 +214,8 @@
             this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
             this.groupBox4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbINVBatHVWarning)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbINVCtrlTemp)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVRefBaseVolt)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVPV2HiV)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVCtrlLoadShorted)).BeginInit();
@@ -242,8 +244,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pbINVFreq)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbGreen)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbRED)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbINVCtrlTemp)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbINVBatHVWarning)).BeginInit();
             this.SuspendLayout();
             // 
             // labRealTime
@@ -1497,6 +1497,50 @@
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "Inverter Status";
             // 
+            // pbINVBatHVWarning
+            // 
+            this.pbINVBatHVWarning.BackgroundImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
+            this.pbINVBatHVWarning.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pbINVBatHVWarning.ErrorImage = global::R12H_UI.Properties.Resources.red_light_filled_128x128;
+            this.pbINVBatHVWarning.InitialImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
+            this.pbINVBatHVWarning.Location = new System.Drawing.Point(7, 133);
+            this.pbINVBatHVWarning.Name = "pbINVBatHVWarning";
+            this.pbINVBatHVWarning.Size = new System.Drawing.Size(14, 15);
+            this.pbINVBatHVWarning.TabIndex = 68;
+            this.pbINVBatHVWarning.TabStop = false;
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.label17.Location = new System.Drawing.Point(20, 133);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(87, 15);
+            this.label17.TabIndex = 67;
+            this.label17.Text = "- 電池高壓報警";
+            // 
+            // pbINVCtrlTemp
+            // 
+            this.pbINVCtrlTemp.BackgroundImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
+            this.pbINVCtrlTemp.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pbINVCtrlTemp.ErrorImage = global::R12H_UI.Properties.Resources.red_light_filled_128x128;
+            this.pbINVCtrlTemp.InitialImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
+            this.pbINVCtrlTemp.Location = new System.Drawing.Point(7, 385);
+            this.pbINVCtrlTemp.Name = "pbINVCtrlTemp";
+            this.pbINVCtrlTemp.Size = new System.Drawing.Size(14, 15);
+            this.pbINVCtrlTemp.TabIndex = 66;
+            this.pbINVCtrlTemp.TabStop = false;
+            // 
+            // label16
+            // 
+            this.label16.AutoSize = true;
+            this.label16.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.label16.Location = new System.Drawing.Point(20, 385);
+            this.label16.Name = "label16";
+            this.label16.Size = new System.Drawing.Size(75, 15);
+            this.label16.TabIndex = 65;
+            this.label16.Text = "- 控制器溫度";
+            // 
             // pbINVRefBaseVolt
             // 
             this.pbINVRefBaseVolt.BackgroundImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
@@ -2122,50 +2166,6 @@
             this.label15.TabIndex = 69;
             this.label15.Text = "圖色說明：";
             // 
-            // pbINVCtrlTemp
-            // 
-            this.pbINVCtrlTemp.BackgroundImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
-            this.pbINVCtrlTemp.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pbINVCtrlTemp.ErrorImage = global::R12H_UI.Properties.Resources.red_light_filled_128x128;
-            this.pbINVCtrlTemp.InitialImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
-            this.pbINVCtrlTemp.Location = new System.Drawing.Point(7, 385);
-            this.pbINVCtrlTemp.Name = "pbINVCtrlTemp";
-            this.pbINVCtrlTemp.Size = new System.Drawing.Size(14, 15);
-            this.pbINVCtrlTemp.TabIndex = 66;
-            this.pbINVCtrlTemp.TabStop = false;
-            // 
-            // label16
-            // 
-            this.label16.AutoSize = true;
-            this.label16.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.label16.Location = new System.Drawing.Point(20, 385);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(75, 15);
-            this.label16.TabIndex = 65;
-            this.label16.Text = "- 控制器溫度";
-            // 
-            // pbINVBatHVWarning
-            // 
-            this.pbINVBatHVWarning.BackgroundImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
-            this.pbINVBatHVWarning.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pbINVBatHVWarning.ErrorImage = global::R12H_UI.Properties.Resources.red_light_filled_128x128;
-            this.pbINVBatHVWarning.InitialImage = global::R12H_UI.Properties.Resources.yellow_light_filled_128x128;
-            this.pbINVBatHVWarning.Location = new System.Drawing.Point(7, 133);
-            this.pbINVBatHVWarning.Name = "pbINVBatHVWarning";
-            this.pbINVBatHVWarning.Size = new System.Drawing.Size(14, 15);
-            this.pbINVBatHVWarning.TabIndex = 68;
-            this.pbINVBatHVWarning.TabStop = false;
-            // 
-            // label17
-            // 
-            this.label17.AutoSize = true;
-            this.label17.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.label17.Location = new System.Drawing.Point(20, 133);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(87, 15);
-            this.label17.TabIndex = 67;
-            this.label17.Text = "- 電池高壓報警";
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -2190,7 +2190,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Form1";
-            this.Text = "R12H Status V1.0";
+            this.Text = "R12H Status V1.1";
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVCommu)).EndInit();
@@ -2206,6 +2206,8 @@
             this.groupBox3.PerformLayout();
             this.groupBox4.ResumeLayout(false);
             this.groupBox4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbINVBatHVWarning)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbINVCtrlTemp)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVRefBaseVolt)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVPV2HiV)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbINVCtrlLoadShorted)).EndInit();
@@ -2234,8 +2236,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pbINVFreq)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbGreen)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbRED)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbINVCtrlTemp)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbINVBatHVWarning)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
