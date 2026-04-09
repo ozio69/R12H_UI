@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11626.88 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "R12H_UI", "R12H_UI.csproj", "{DB3DDC67-A5D2-4503-8D7F-8E13795C9300}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB3DDC67-A5D2-4503-8D7F-8E13795C9300}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB3DDC67-A5D2-4503-8D7F-8E13795C9300}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB3DDC67-A5D2-4503-8D7F-8E13795C9300}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB3DDC67-A5D2-4503-8D7F-8E13795C9300}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1238BF3-B0F9-4733-B720-BC43497AE394}
+	EndGlobalSection
+EndGlobal
